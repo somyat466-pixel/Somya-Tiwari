@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: glowup-beauty-community
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    disk:
+      name: glowup-data
+      mountPath: /opt/render/project/src/data
+      sizeGB: 1
